@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Navigation Drawer Menu -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <group android:checkableBehavior="single">
+        
+        <item
+            android:id="@+id/nav_main_currencies"
+            android:icon="@android:drawable/star_big_on"
+            android:title="Main Currencies" />
+        
+        <item
+            android:id="@+id/nav_all_currencies"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="All Currencies" />
+        
+        <item
+            android:id="@+id/nav_search"
+            android:icon="@android:drawable/ic_menu_search"
+            android:title="Search" />
+        
+    </group>
+    
+    <item android:title="Actions">
+        <menu>
+            <item
+                android:id="@+id/nav_refresh"
+                android:icon="@android:drawable/ic_menu_rotate"
+                android:title="Refresh" />
+        </menu>
+    </item>
+    
+</menu>

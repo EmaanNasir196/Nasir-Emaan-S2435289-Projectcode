@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Glassmorphism Background for Bottom Navigation - Dark Theme -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- White background (Forced Light Mode) -->
+    <item>
+        <shape android:shape="rectangle">
+            <!-- Solid white background -->
+            <solid android:color="#FFFFFF" />
+            <!-- Rounded top corners -->
+            <corners
+                android:topLeftRadius="24dp"
+                android:topRightRadius="24dp"
+                android:bottomLeftRadius="0dp"
+                android:bottomRightRadius="0dp" />
+        </shape>
+    </item>
+
+    <!-- Subtle gradient overlay for depth -->
+    <item android:top="0dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="90"
+                android:startColor="#33FFFFFF"
+                android:centerColor="#11FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="linear" />
+            <corners
+                android:topLeftRadius="24dp"
+                android:topRightRadius="24dp"
+                android:bottomLeftRadius="0dp"
+                android:bottomRightRadius="0dp" />
+        </shape>
+    </item>
+
+    <!-- Top border for glass reflection effect -->
+    <item android:top="0dp" android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#22FFFFFF" />
+            <corners
+                android:topLeftRadius="24dp"
+                android:topRightRadius="24dp"
+                android:bottomLeftRadius="0dp"
+                android:bottomRightRadius="0dp" />
+        </shape>
+    </item>
+
+</layer-list>

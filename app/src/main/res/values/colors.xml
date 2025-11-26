@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium Finance Color Palette - Inspired by Revolut, Wise, Bloomberg -->
+
+    <!-- Primary Colors -->
+    <color name="primary_blue">#0057D9</color>
+    <color name="primary_blue_dark">#003D9E</color>
+    <color name="primary_blue_light">#3A7FE8</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary_green">#009D57</color>
+    <color name="secondary_green_dark">#007A42</color>
+    <color name="secondary_green_light">#00C46D</color>
+
+    <!-- Primary Green Theme for Headers and Top Bars -->
+    <color name="pure_green">#0C3A2D</color>
+    <color name="pure_green_dark">#0A2F23</color>
+    <color name="pure_green_light">#0E4638</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_gold">#FFB800</color>
+    <color name="accent_cyan">#00D4FF</color>
+
+    <!-- Background Colors - Light Theme -->
+    <color name="background_light">#F5F7FA</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="card_light">#FFFFFF</color>
+
+    <!-- Background Colors - Dark Theme -->
+    <color name="background_dark">#121826</color>
+    <color name="surface_dark">#1E2430</color>
+    <color name="card_dark">#252D3C</color>
+
+    <!-- Text Colors - Light Theme (Black/Dark) -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#4A5568</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_tertiary">#718096</color>
+
+    <!-- Text Colors - Dark Theme (Forced to Black for White Theme) -->
+    <color name="text_dark_primary">#000000</color>
+    <color name="text_dark_secondary">#4A5568</color>
+
+    <!-- Functional Colors -->
+    <color name="success">#009D57</color>
+    <color name="error">#FF3B30</color>
+    <color name="warning">#FFB800</color>
+    <color name="info">#0057D9</color>
+
+    <!-- Currency Rate Colors -->
+    <color name="rate_increase">#009D57</color>
+    <color name="rate_decrease">#FF3B30</color>
+    <color name="rate_neutral">#6D7787</color>
+
+    <!-- Light Rate Card Backgrounds - More Visible -->
+    <color name="rate_card_increase">#D1FAE5</color>
+    <color name="rate_card_decrease">#FEE2E2</color>
+    <color name="rate_card_neutral">#FFFFFF</color>
+
+    <!-- Light Rate Card Borders - More Pronounced -->
+    <color name="rate_border_increase">#10B981</color>
+    <color name="rate_border_decrease">#EF4444</color>
+    <color name="rate_border_neutral">#D1D5DB</color>
+
+    <!-- Standard Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Shadows & Overlays -->
+    <color name="shadow_light">#1A000000</color>
+    <color name="overlay_dark">#80000000</color>
+
+    <!-- Bottom Navigation -->
+    <color name="nav_selected">#0C3A2D</color>
+    <color name="nav_unselected">#6D7787</color>
+
+    <!-- Legacy colors for compatibility -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#0057D9</color>
+    <color name="purple_700">#003D9E</color>
+    <color name="teal_200">#00D4FF</color>
+    <color name="teal_700">#009D57</color>
+</resources>

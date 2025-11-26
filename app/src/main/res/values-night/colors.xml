@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Theme Only - All colors forced to light theme values -->
+
+    <!-- Background Colors - White Theme -->
+    <color name="background_light">#FFFFFF</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="card_light">#FFFFFF</color>
+
+    <!-- Text Colors - Black for visibility -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#4A5568</color>
+</resources>
